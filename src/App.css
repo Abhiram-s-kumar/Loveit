@@ -1,0 +1,211 @@
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffeef8 0%, #ffe0f0 50%, #ffd4e8 100%);
+  overflow: hidden;
+}
+
+.question-box {
+  text-align: center;
+  background: white;
+  padding: 3rem;
+  border-radius: 30px;
+  box-shadow: 0 20px 60px rgba(255, 105, 180, 0.3);
+  position: relative;
+  min-width: 500px;
+  min-height: 400px;
+}
+
+.question {
+  font-size: 2.5rem;
+  color: #ff69b4;
+  margin-bottom: 3rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.2);
+}
+
+.buttons-container {
+  position: relative;
+  width: 100%;
+  height: 200px;
+}
+
+.answer-button {
+  padding: 1rem 3rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: none;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.yes-button {
+  background: linear-gradient(135deg, #ff6b9d 0%, #ff1493 100%);
+  color: white;
+}
+
+.yes-button:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+  box-shadow: 0 8px 20px rgba(255, 20, 147, 0.4);
+}
+
+.no-button {
+  background: linear-gradient(135deg, #a8e6cf 0%, #56ab91 100%);
+  color: white;
+}
+
+.no-button:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+  box-shadow: 0 8px 20px rgba(86, 171, 145, 0.4);
+}
+
+.message-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffeef8 0%, #ffe0f0 50%, #ffd4e8 100%);
+  animation: fadeIn 1s ease-in;
+}
+
+.heart-animation {
+  font-size: 8rem;
+  animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.3);
+  }
+  50% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.love-message {
+  font-size: 3rem;
+  color: #ff1493;
+  text-align: center;
+  margin: 2rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.3);
+  animation: slideUp 1s ease-out;
+}
+
+.love-message-sub {
+  font-size: 1.8rem;
+  color: #ff69b4;
+  text-align: center;
+  max-width: 800px;
+  line-height: 1.6;
+  animation: slideUp 1.2s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.note-box {
+  min-height: 450px;
+}
+
+.note-textarea {
+  width: 100%;
+  padding: 1.5rem;
+  font-size: 1.2rem;
+  border: 3px solid #ffb6d9;
+  border-radius: 20px;
+  resize: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-bottom: 2rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.note-textarea:focus {
+  border-color: #ff69b4;
+}
+
+.note-textarea::placeholder {
+  color: #ffb6d9;
+}
+
+.submit-button {
+  padding: 1rem 3rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff6b9d 0%, #ff1493 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(255, 20, 147, 0.4);
+  transition: transform 0.2s ease;
+}
+
+.submit-button:hover {
+  transform: scale(1.1);
+}
+
+.submit-button:active {
+  transform: scale(0.95);
+}
+
+.note-display {
+  margin-top: 3rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2);
+  max-width: 600px;
+  animation: slideUp 1.5s ease-out;
+}
+
+.note-title {
+  font-size: 1.8rem;
+  color: #ff69b4;
+  margin-bottom: 1rem;
+}
+
+.note-text {
+  font-size: 1.3rem;
+  color: #333;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.message-time {
+  font-size: 1rem;
+  color: #999;
+  margin-top: 1rem;
+  font-style: italic;
+}
